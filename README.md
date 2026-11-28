@@ -1,3 +1,4 @@
+[ON WORK]
 # 🧾 PHP MVC PDF Generator (SaaS Billing System)
 
 Un generador de facturas en PDF construido desde cero utilizando **PHP puro** (Vanilla PHP). Este proyecto demuestra la implementación de una arquitectura **MVC (Modelo-Vista-Controlador)** sin depender de frameworks pesados, enfocado en el rendimiento y las buenas prácticas de desarrollo.
